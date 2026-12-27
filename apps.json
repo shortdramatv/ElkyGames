@@ -1,10 +1,10 @@
 {
   "apps": [
     {
-      "appName": "Gamezop",
-      "iconUrl": "https://play-lh.googleusercontent.com/rejYPlhGlnajAxiaR9LmJCSUem9vE-Tde1cD8paFERGZGGpSAIazlHq-eFsQs_0Y-1qF7odFG9H3okmOZoeXJw=w240-h480-rw",
+      "appName": "Horror Games Hub",
+      "iconUrl": "https://play-lh.googleusercontent.com/upz9iP7qKdGHdrLYgtkq6Dkkj4QQ4m2Pc6x1qU8qn2pMOyLIMP1UJfV-ATLN3JaIwu_HaRXdlpiC1HRBaDRgiw=w240-h480-rw",
       "subtitle": "Download now",
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gamezop",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.horrorgames",
       "createdAt": "2025-01-10T10:00:00.000Z"
     },
     {
@@ -26,13 +26,6 @@
       "iconUrl": "https://lh3.googleusercontent.com/FOcpYe9vcDWE-WWaLo5bqRoZXJTYhxvdPXRlw8qt9VBR608V54eJsEVtlx2JOcfHu16IMpcbwTs=s512",
       "subtitle": "Download now",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.elky",
-      "createdAt": "2025-01-10T10:00:00.000Z"
-    },
-    {
-      "appName": "Horror Games Hub",
-      "iconUrl": "https://play-lh.googleusercontent.com/upz9iP7qKdGHdrLYgtkq6Dkkj4QQ4m2Pc6x1qU8qn2pMOyLIMP1UJfV-ATLN3JaIwu_HaRXdlpiC1HRBaDRgiw=w240-h480-rw",
-      "subtitle": "Download now",
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.horrorgames",
       "createdAt": "2025-01-10T10:00:00.000Z"
     },
     {
